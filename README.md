@@ -15,6 +15,8 @@ In your `requirements.txt` file, add the following:
 
 To use a pre-release version (Eg. `1.0.1-rc1`), modify the above line to `appengine-python-standard>=[insert_version]` (Eg. `appengine-python-standard>=1.0.1-rc1`).
 
+On Python 3.10 and later, this SDK allows `urllib3` 2.x. Apps that need `urllib3` 1.26 can add `urllib3<2` to `requirements.txt`.
+
 In your app's `app.yaml`, add the following:
 
 `app_engine_apis: true`
